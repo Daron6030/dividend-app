@@ -785,6 +785,19 @@
             },
             "notify": true,
             "comment": ""
+        },
+        {
+            "date": "2026-12-01",
+            "month": "2026-10",
+            "restaurant": "Фонтанка",
+            "amount": 116000,
+            "mode": "Вся сумма: Тарасенко",
+            "distribution": {
+                "Ядровы": 0,
+                "Тарасенко": 100
+            },
+            "notify": true,
+            "comment": ""
         }
     ]
 }
