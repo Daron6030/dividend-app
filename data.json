@@ -811,6 +811,19 @@
             },
             "notify": true,
             "comment": ""
+        },
+        {
+            "date": "2026-12-01",
+            "month": "2026-10",
+            "restaurant": "Гончарная",
+            "amount": 30000,
+            "mode": "Вся сумма: Ядровы",
+            "distribution": {
+                "Ядровы": 100,
+                "Тарасенко": 0
+            },
+            "notify": true,
+            "comment": ""
         }
     ]
 }
