@@ -850,6 +850,19 @@
             },
             "notify": true,
             "comment": ""
+        },
+        {
+            "date": "2026-12-15",
+            "month": "2026-10",
+            "restaurant": "Фонтанка",
+            "amount": 120000,
+            "mode": "Вся сумма: Ядровы",
+            "distribution": {
+                "Ядровы": 100,
+                "Тарасенко": 0
+            },
+            "notify": true,
+            "comment": ""
         }
     ]
 }
